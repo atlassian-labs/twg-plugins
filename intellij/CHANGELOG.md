@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.16
+
+Document CLI installer analytics and how to opt out.
+
 ## 0.2.0
 
 - Added a fresh-install setup notification when Teamwork Graph CLI is missing.

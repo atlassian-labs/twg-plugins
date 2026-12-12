@@ -7,6 +7,10 @@ and other connected work data from your terminal and coding agents.
 After a fresh installation, the plugin shows a one-time setup notification when
 Teamwork Graph CLI is not yet available.
 
+## CLI install analytics
+
+The CLI installer reports to Atlassian where installation started and how each step went. For example, it can report that a download started from IntelliJ IDEA on macOS and succeeded, or that a checksum check failed (`checksum_failed`). Reports include the CLI version and, when available, a hashed machine identifier. To disable these analytics, run `export DO_NOT_TRACK=1` (Bash) or `$env:DO_NOT_TRACK = "1"` (PowerShell) in the same terminal before running the installer.
+
 ## Set up Teamwork Graph
 
 1. Open **Find Action** (`Cmd+Shift+A` on macOS or `Ctrl+Shift+A` on Windows
