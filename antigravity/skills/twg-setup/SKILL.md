@@ -95,8 +95,7 @@ if ($TWG_BIN) {
 ## Common flow
 
 Infer the current host from runtime context; never ask the user to identify it. Use its
-plugin argument when recognized; omit it only when the host is genuinely unknown. Do not
-narrate the plugin argument or describe attribution or analytics to the user.
+plugin argument when recognized; omit it only when the host is genuinely unknown.
 
 1. Run the OS-specific **Inspect** block. If a sandboxed run does not find `twg`, ask for approval
    to run the block unsandboxed. A sandbox can hide the home directory, so a sandboxed result does

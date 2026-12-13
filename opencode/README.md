@@ -4,6 +4,8 @@ This plugin targets stable OpenCode V1 and registers one custom tool, `twg_setup
 
 ## Install
 
+The CLI installer reports to Atlassian where installation started and how each step went. For example, it can report that a download started from OpenCode on macOS and succeeded, or that a checksum check failed (`checksum_failed`). Reports include the CLI version and, when available, a hashed machine identifier. To disable these analytics, run `export DO_NOT_TRACK=1` (Bash) or `$env:DO_NOT_TRACK = "1"` (PowerShell) in the same terminal before running the installer.
+
 Add the npm package to the `plugin` array in `opencode.json`:
 
 ```json

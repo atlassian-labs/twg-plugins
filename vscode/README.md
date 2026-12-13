@@ -7,6 +7,10 @@ connected work data from your terminal and coding agents.
 After installation, VS Code opens a **Teamwork Graph: Get Started** walkthrough
 so the setup action and next steps are easy to find.
 
+## CLI install analytics
+
+The CLI installer reports to Atlassian where installation started and how each step went. For example, it can report that a download started from VS Code on macOS and succeeded, or that a checksum check failed (`checksum_failed`). Reports include the CLI version and, when available, a hashed machine identifier. To disable these analytics, run `export DO_NOT_TRACK=1` (Bash) or `$env:DO_NOT_TRACK = "1"` (PowerShell) in the same terminal before running the installer.
+
 ## Set up Teamwork Graph
 
 1. Open the Command Palette (`Cmd+Shift+P` on macOS or `Ctrl+Shift+P` on

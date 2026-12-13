@@ -2,7 +2,7 @@
   "name": "twg-vscode",
   "displayName": "Atlassian Teamwork Graph CLI",
   "description": "Bring Jira, Confluence, Bitbucket, and connected work context into VS Code and coding agents with Atlassian Teamwork Graph CLI.",
-  "version": "0.2.0",
+  "version": "1.0.16",
   "publisher": "atlassian",
   "license": "SEE LICENSE IN LICENSE.txt",
   "homepage": "https://developer.atlassian.com/cloud/twg-cli/",

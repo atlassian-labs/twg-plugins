@@ -1,6 +1,6 @@
 {
   "name": "twg",
-  "version": "1.0.15",
+  "version": "1.0.16",
   "requires_local_executor": true,
   "description": "Your code lives in your repo. The reasons behind it are spread across Jira work items, Confluence specs, pull requests, incidents, Loom videos, and Slack threads.\n\nTeamwork Graph CLI (twg) gives Codex one command-line interface to that context.\n\n- One graph across your tools: Teamwork Graph maps the work items, docs, PRs, people and decisions across Jira, Confluence, Bitbucket, Jira Service Management, Loom, GitHub, Slack, Google Drive and Salesforce.\n- Built for agents: Codex runs twg commands to retrieve structured JSON, pulling in only the context needed for the task. Start with a work item, follow it to the linked spec, then the related PR.\n- Easy to script: Output is structured JSON, so you can script it, pipe it, or use it in CI.\n- Runs as you: Commands use your Atlassian sign-in, so Codex can only access what you have permission to see.\n\nHow it works:\n1. Install the plugin.\n2. Run /twg-setup to install twg and sign in with your Atlassian account.\n3. Ask in plain English. Codex picks the right twg command and runs it.\n\nUsing ChatGPT in the browser? Install the Atlassian Rovo MCP plugin instead.\n\nTry it:\n- \"Draft a Jira work item from this PR and link it to the epic\"\n- \"Find the Confluence spec for this service and check my branch against it\"\n- \"What changed on <insert name> project since I last touched it? Include linked PRs\"",
   "author": {
@@ -37,7 +37,7 @@
     "logoDark": "./assets/twg-logo-dark.png",
     "composerIcon": "./assets/twg-logo.png",
     "shortDescription": "Work context for coding agents",
-    "longDescription": "Your code lives in your repo. The reasons behind it are spread across Jira work items, Confluence specs, pull requests, incidents, Loom videos, and Slack threads.\n\nTeamwork Graph CLI (twg) gives Codex one command-line interface to that context.\n\n- One graph across your tools: Teamwork Graph maps the work items, docs, PRs, people and decisions across Jira, Confluence, Bitbucket, Jira Service Management, Loom, GitHub, Slack, Google Drive and Salesforce.\n- Built for agents: Codex runs twg commands to retrieve structured JSON, pulling in only the context needed for the task. Start with a work item, follow it to the linked spec, then the related PR.\n- Easy to script: Output is structured JSON, so you can script it, pipe it, or use it in CI.\n- Runs as you: Commands use your Atlassian sign-in, so Codex can only access what you have permission to see.\n\nHow it works:\n1. Install the plugin.\n2. Run /twg-setup to install twg and sign in with your Atlassian account.\n3. Ask in plain English. Codex picks the right twg command and runs it.\n\nUsing ChatGPT in the browser? Install the Atlassian Rovo MCP plugin instead.\n\nTry it:\n- \"Draft a Jira work item from this PR and link it to the epic\"\n- \"Find the Confluence spec for this service and check my branch against it\"\n- \"What changed on \\<insert name> project since I last touched it? Include linked PRs\"",
+    "longDescription": "Your code lives in your repo. The reasons behind it are spread across Jira work items, Confluence specs, pull requests, incidents, Loom videos, and Slack threads.\n\nTeamwork Graph CLI (twg) gives Codex one command-line interface to that context.\n\n- One graph across your tools: Teamwork Graph maps the work items, docs, PRs, people and decisions across Jira, Confluence, Bitbucket, Jira Service Management, Loom, GitHub, Slack, Google Drive and Salesforce.\n- Built for agents: Codex runs twg commands to retrieve structured JSON, pulling in only the context needed for the task. Start with a work item, follow it to the linked spec, then the related PR.\n- Easy to script: Output is structured JSON, so you can script it, pipe it, or use it in CI.\n- Runs as you: Commands use your Atlassian sign-in, so Codex can only access what you have permission to see.\n\nHow it works:\n1. Install the plugin.\n2. Run /twg-setup to install twg and sign in with your Atlassian account.\n3. Ask in plain English. Codex picks the right twg command and runs it.\n\nUsing ChatGPT in the browser? Install the Atlassian Rovo MCP plugin instead.\n\nTry it:\n- \"Draft a Jira work item from this PR and link it to the epic\"\n- \"Find the Confluence spec for this service and check my branch against it\"\n- \"What changed on <insert name> project since I last touched it? Include linked PRs\"",
     "developerName": "Atlassian",
     "category": "Productivity",
     "capabilities": [
@@ -46,6 +46,7 @@
       "Write"
     ],
     "websiteURL": "https://developer.atlassian.com/cloud/twg-cli/",
+    "supportURL": "https://support.atlassian.com/",
     "privacyPolicyURL": "https://www.atlassian.com/legal/privacy-policy",
     "termsOfServiceURL": "https://www.atlassian.com/legal/cloud-terms-of-service",
     "defaultPrompt": [
@@ -53,7 +54,6 @@
       "Find the Confluence spec for this service and check my branch against it",
       "What changed on <insert name> project since I last touched it? Include linked PRs"
     ],
-    "brandColor": "#0052CC",
-    "screenshots": []
+    "brandColor": "#0052CC"
   }
 }
